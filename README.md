@@ -50,7 +50,8 @@ o	First, load the netlist. You can browse for the file and select “Top cell : 
 
 o	An MMMC browser Pops Up.
 
-<img width="819" height="670" alt="image" src="https://github.com/user-attachments/assets/a40088b2-43dd-4250-b4ff-35ef4e00b9d2" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/bd2844b1-fabb-49cb-8b11-3b759aa217a2" />
+
 
 The order of adding the MMMC Objects is as follows. 
 
@@ -69,30 +70,40 @@ In order to add any of the objects, make a right click on the corresponding labe
 Adding Liberty Files (slow.lib, fast.lib) under “Library Sets
 
 • add slow.lib with a label Slow or any identifier of your own.
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/2c00fd50-14af-4b62-bb7d-e9837e5452b1" />
 
 ### Fig.1 Add slow Library set
 
 • add fast.lib with a label Fast or any identifier of your own.
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/e023ce30-07e2-4bcb-bfbe-157adbdbd727" />
 
 ### Fig.2 Add fast Library set
 
 • Adding RC Corners can also be done in a similar process. The temperature value can be found under the corresponding liberty file. Also, cap table and RC Tech files can be added from Foundry where available.
+<img width="1918" height="1193" alt="image" src="https://github.com/user-attachments/assets/be9799e0-16ad-45b5-8756-7eb48db6b896" />
 
 ### Fig.3 Add RC corner
 
 • Delay Corners are formed by combining Library Sets with RC Corners.
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/77cfd9af-4839-4154-b3b2-ee07361bb06d" />
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/6408b024-d979-4ea8-b74c-1b301d4de4fa" />
 
 ### Fig.4 Add Delay corner Max_delay & Min_delay
 
 • Similarly, SDC can be read under the MMMC Object of “Constraints”.
+<img width="1918" height="1197" alt="image" src="https://github.com/user-attachments/assets/45f89069-ab71-4070-a9c9-ddca9fab9d93" />
 
 ### Fig.5 SDC Constraint file
 
 • Analysis Views are formed from combinations of SDC and Delay Corner.
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/389176b7-cd3c-49c3-9709-7f62828f515b" />
+<img width="1915" height="1198" alt="image" src="https://github.com/user-attachments/assets/1e71d276-ddec-46e3-8115-a94bef83eb8f" />
 
 ### Fig.6 Add Analysis View Worstcase & Bestcase
 
 • Once “Best” and “Worst” Analysis views are created, assign them to Setup and Hold.
+<img width="1913" height="1198" alt="image" src="https://github.com/user-attachments/assets/9263235a-a8e7-4ca3-a522-6042796aad26" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/cc62bc56-c5c6-4197-bd92-6b12e8a2d6ce" />
 
 ### Fig.7 Add Setup Analysis View & Hold Analysis View
 
@@ -102,11 +113,11 @@ Adding Liberty Files (slow.lib, fast.lib) under “Library Sets
 
 • After saving the script, go back to Import Design window and Click “OK” to load your design.
 
-<img width="829" height="504" alt="image" src="https://github.com/user-attachments/assets/2ea41359-4fb2-4251-aaca-1dfe54f40769" />
 
 In the Import Design window click the save option to save the Default.globals file
 
 • A rectangular or square box appears in your GUI if and only if all the inputs are read properly.
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/b48623fa-260f-41ac-b0f6-5270bafdaae1" />
 
 ### Fig.8 Core area
 • The internal area of the box is called “Core Area”. 
@@ -126,6 +137,7 @@ Steps under Floorplan :
 3. Channel Spacing between Core Boundary to IO Boundary
    
 • Select Floorplan → Specify Floorplan to modify/add concerned values to the above Factors. On adding/modifying the concerned values, the core area is also modified.
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/2aeb2278-5e22-4523-b110-6bfc7ee4332d" />
 
 ### Fig.9 Specify Floorplan 
 
@@ -173,6 +185,7 @@ Moreover, the cells that would be placed inside the core area are expected to ha
 • To perform Special Route, Select Route → Special Route → Add Nets → OK. 
 
 • After the Special Route is complete, all the Standard Cell Rows turn to the Color coded for Metal 1 
+<img width="1915" height="1198" alt="image" src="https://github.com/user-attachments/assets/db856749-c48d-4549-abae-de5eb8c761a0" />
 
 ### Fig. 10 Power plan 
 
@@ -185,6 +198,7 @@ The complete Power Planning process makes sure Every Standard Cell receives enou
 2. Select Place → Place Standard Cell → Run Full Placement → Mode → Enable ‘Place I/O Pins’ → OK → OK .
    
 • All the Standard Cells and Pins are placed as per the communication between them, i.e., Two communicating Cells are placed as close as possible so that shorter Net lengths can be used for connections as Shorter Net Lengths enable Better Timing Results.
+<img width="1917" height="1195" alt="image" src="https://github.com/user-attachments/assets/239e347f-1eaa-4767-a6c1-1e2431faeb6b" />
 
 ### Fig. 11 Placement of standard Cells 
 
